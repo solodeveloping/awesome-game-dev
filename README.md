@@ -28,9 +28,35 @@ Trim sheets are a way of creating modular assets by reusing the same texture at 
 * And you can just look it up like usual:
 * https://sketchfab.com/search?features=downloadable&licenses=322a749bcfa841b29dff1e8a1bb74b0b&licenses=b9ddc40b93e34cdca1fc152f39b9f375&licenses=7c23a1ba438d4306920229c12afcb5f9&q=trim+sheet&type=models
 
+## Godot resources
+
+* https://github.com/maxfieldev/godot-themes-hub
+* Themes for Godot
+* https://github.com/godotengine/godot-demo-projects
+* Examples/demos for Godot
+
 ## Godot shaders
 
 * https://godotshaders.com
+* https://github.com/DigvijaysinhGohil/Godot-Shader-Lib
+* https://github.com/jamespadgett/kiln-godot-shaders
+* https://github.com/Krankomat/godot-gameboy-palette-swap
+* https://github.com/arkology/ShaderV
+* VisualShader addon, adds many nodes
+* https://store.godotengine.org/asset/fcidade/pixel-planet-godot-shader/
+* 2D planet shader
+* https://github.com/Deep-Fold/PixelPlanets
+* Original 2D planet shader
+* https://github.com/profesorshader/shader-dynamic-animated-liquid-texture
+* Blood or liquid shader
+* https://github.com/Rytelier/Godot-Color-Grading
+* Color grading in Godot (I think you can do that by default though)
+* https://github.com/godotengine/godot-demo-projects/tree/master/2d/screen_space_shaders
+* Post-processing examples
+* https://github.com/gdquest-demos/godot-shaders
+* Lots of shaders
+* https://godotshaders.com/snippet/fractal-brownian-motion-fbm/
+* FBM noise
 
 ## Godot tutorials
 
@@ -81,6 +107,8 @@ Trim sheets are a way of creating modular assets by reusing the same texture at 
 * https://reshade.me/
 * https://github.com/crosire/reshade
 * Allows to see the geometry and other things inside a game
+* https://github.com/Mortalitas/GShade
+* Fork of reshade, supports 300+ games
 
 ## Blogs
 
@@ -88,3 +116,7 @@ Trim sheets are a way of creating modular assets by reusing the same texture at 
 * AAA analysis
 * https://simonschreibt.de/game-art-tricks/
 * AAA analysis
+* https://thebookofshaders.com/
+* Shaders
+* https://agatedragon.blog/
+* Shaders and effects
