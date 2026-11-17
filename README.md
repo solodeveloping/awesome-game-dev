@@ -61,7 +61,7 @@ Trim sheets are a way of creating modular assets by reusing the same texture at 
 ## Godot tutorials
 
 * https://catlikecoding.com/godot/procedural-gpu-patterns/
-* https://github.com/jasper-flick/godot-procedural-gpu-patterns?tab=readme-ov-file
+* https://github.com/jasper-flick/godot-procedural-gpu-patterns
 
 ## Texture processing
 
@@ -69,6 +69,8 @@ Trim sheets are a way of creating modular assets by reusing the same texture at 
 * https://github.com/wareya/webtyler/
 * found in this video [Draw fewer tiles - by using a Dual-Grid system!](https://www.youtube.com/watch?v=jEWFSv3ivTg)
 * not sure if there was more explanations about it
+* https://github.com/azagaya/laigter
+* Generate normal maps from a texture
 
 ## Godot Skybox
 
