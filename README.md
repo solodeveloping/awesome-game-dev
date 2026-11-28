@@ -19,6 +19,7 @@ Tools and resources about game dev
 
 * https://search.creativecommons.org/ : search on many websites for open-source assets
 * https://www.sharetextures.com/
+* https://pdtextures.blogspot.com/: 100 (+?) seamless public domain textures
 
 ## Trim sheets
 
