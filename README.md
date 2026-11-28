@@ -113,6 +113,50 @@ Trim sheets are a way of creating modular assets by reusing the same texture at 
 * https://github.com/Mortalitas/GShade
 * Fork of reshade, supports 300+ games
 
+### Map making
+
+* https://azgaar.github.io/Fantasy-Map-Generator/
+* https://github.com/Azgaar/Fantasy-Map-Generator
+* One of the best map creation tool
+
+* https://mercurial20.github.io/loremapper/
+* https://github.com/mercurial20/loremapper
+* Also looks pretty good
+
+* https://www.mipui.net/app/index.html
+* https://github.com/amishne/mipui
+* Room/interior making tool
+
+* https://campaignwiki.org/gridmapper.svg
+* https://src.alexschroeder.ch/
+* Room/interior making tool
+
+* https://github.com/AleVersace/Vers
+* untested (itch is blocking VPNs)
+
+* https://www.cauldron-vtt.net/
+* https://gitlab.com/hsleisink/cauldron
+* untested (need an account)
+* Might be more RPG-oriented
+
+* https://www.planarally.io/
+* https://github.com/Kruptein/PlanarAlly
+* untested (self-hosted)
+
+* https://libre-vtt.pages.dev/eng/
+* https://github.com/EDG-coder/Libre-VTT
+* untested (executable or need an account)
+
+* https://www.rptools.net/toolbox/maptool/
+* https://github.com/RPTools/maptool
+* untested (executable)
+
+* https://www.mapeditor.org/
+* https://github.com/mapeditor/tiled
+* Tilemap creator
+
+More tools linked here: https://www.rptools.net/community/
+
 ## Blogs
 
 * https://www.adriancourreges.com/blog/
